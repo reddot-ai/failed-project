@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     
+    <title>Coin Converter</title>
+     <link rel="stylesheet" href="style4.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double+Ink:wght@100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jura:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="page-title">
+    <h1>Coin Converter</h1>
+    <p>Click your way to riches! Earn money with every click, buy upgrades to increase your earnings, and watch your fortune grow. How rich can you get?”</p>
+
+    </div>
+    <div class="car-list">
+    <h1>Cars Owned:</h1>
+    <ul id="list"></ul>
+    <ul id="secondlist"></ul>
+    <ul id="thirdlist"></ul>
+    <ul id="fourthlist"></ul>
+    <ul id="fifthlist"></ul>
+    </div>
+    <div class="game-stats">
+        <p>Clicks: <span id="game-clicks" style="color: black;">0</span></p>
+        <p>XP:<span id="game-xp" style="color: black;">0</span></p>
+        <p>ClickMoney: <span id="game-money" style="color: black;">0</span></p>
+        
+    </div>
+    <div class="second-click">
+        <p>Clicks: <span id="second-click">0</span></p>
+    </div>
+    <div class="game-buttons">
+        <div class="second-button">
+        <button onclick="clickGenerate()" class="first-button">Click!</button>
+        </div>
+        <div class="only-button">
+        <button onclick="convertClicks()">Convert</button>
+</div>
+    </div>
+    <div class="product-info">
+      
+        
+       <h2>Audi RS5</h2>
+       <p></p>
+          <button onclick="buyCar()" class="buy-button" id="firstbutton">100 CM</button>
+          
+        <h2 >BMW M6</h2>
+          <button onclick="buyFirstCar()" class="buy-button">150 CM</button>
+       
+
+        <h2 class="htwo-special">Mercedes CLS63</h2>
+          <button onclick="buySecondCar()" class="buy-button">200 CM</button>
+          
+      
+      <h2 class="htwo-special2">Volkswagen Golf 4</h2>
+          <button onclick="buyThirdCar()" class="buy-button">50 CM</button>
+        <h2 class="htwo-special3">Porsche 911</h2>
+          <button onclick="buyFourthCar()" class="buy-button">300 CM</button>
+        
+      
+      </div>
+
+    <script src="index4.js"></script>
+    </body>
+    
